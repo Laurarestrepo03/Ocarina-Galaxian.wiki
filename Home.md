@@ -6,3 +6,5 @@ Bienvenid@ a la wiki del equipo Ocarina. Aquí encontrarás la documentación de
 
 ### Individual
 - [Post mortems individuales](https://github.com/Laurarestrepo03/Ocarina-Galaxian/wiki/post-mortems-individuales)
+
+<!-- ℹ️ _Estos archivos también pueden ser encontrados en la carpeta [docs](https://github.com/Laurarestrepo03/Ocarina-Galaxian/docs) del repositorio_ -->
