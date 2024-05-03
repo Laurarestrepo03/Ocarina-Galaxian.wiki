@@ -6,3 +6,6 @@
 -----------
 #### Individual
 - [Post mortems individuales](https://github.com/Laurarestrepo03/Ocarina-Galaxian/wiki/post-mortems-individuales)
+-----------
+#### Otros
+- [Avance semana 5](https://github.com/Laurarestrepo03/Ocarina-Galaxian/wiki/avance-semana-5)
