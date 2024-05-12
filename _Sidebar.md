@@ -9,3 +9,4 @@
 -----------
 #### Otros
 - [Avance semana 5](https://github.com/Laurarestrepo03/Ocarina-Galaxian/wiki/avance-semana-5)
+- [Avance semana 6](https://github.com/Laurarestrepo03/Ocarina-Galaxian/wiki/avance-semana-6)
