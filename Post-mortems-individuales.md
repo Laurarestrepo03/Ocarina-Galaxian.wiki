@@ -1,4 +1,4 @@
-Los documentos de post-mortems individuales pueden ser encontrados en los siguientes enlaces:
+Los documentos individuales de post-mortem pueden ser encontrados en los siguientes enlaces:
 
 - <img alt="leonardo" height="15" src="https://avatars.githubusercontent.com/u/120527122?v=4"> [Leonardo Barrios]() `❗TODO` <br> 
 - <img alt="miguel" height="15" src="https://avatars.githubusercontent.com/u/69638174?v=4"> [Miguel Cárdenas]() `❗TODO` <br>
