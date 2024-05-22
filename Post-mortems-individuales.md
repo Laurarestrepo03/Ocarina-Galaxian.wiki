@@ -7,5 +7,5 @@ Los documentos de post-mortem individuales pueden ser encontrados en los siguien
 
 Estos documentos cuentan con el siguiente contenido:
 - Descripción del trabajo
-- Qué salió bien, qué salió mal y qué puede mejorar 
+- Qué salió bien, qué salió mal y qué puede cambiar 
 - Evaluación del aprendizaje
